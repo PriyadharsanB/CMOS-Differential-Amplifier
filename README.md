@@ -6,6 +6,8 @@ By Priyadharsan
 
 ## Overview
 
+![Circuit schematic](<Circuit_design/schematic.png>)
+
 The amplifier consists of an NMOS differential pair, a PMOS active load (current mirror), and an NMOS current-mirror bias network, converting a differential input into a single-ended amplified output.
 
 Design targets: **GBW ≈ 5 MHz**, **SR ≈ 10 V/µs**, VDD = 1.8 V. The tail current (~50 µA) was derived directly from the slew rate requirement (SR = I/CL, with CL = 10 pF), and W/L ratios were sized to hit sufficient gm without pushing devices out of saturation across the 0.8 V–1.6 V input common-mode range.
