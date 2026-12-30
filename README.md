@@ -1,7 +1,6 @@
 # CMOS-Differential-Amplifier
 Design and analysis of CMOS Differential Amp in LTSpice using TSMC's 180nm node process parameters, , built as a foundational analog IC design study — covering the differential pair, active load, and current-mirror biasing that form the front end of most op-amps.
 
-By Priyadharsan 
 ---
 
 ## Overview
